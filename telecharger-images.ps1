@@ -1,0 +1,10 @@
+# Windows PowerShell : télécharge les photos depuis l'ancien site Wix vers assets\img\
+$dir = Join-Path $PSScriptRoot 'assets\img'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/0f7392_58244eff60c54bfa8bb2c33225b3c4ac~mv2.jpg/v1/fill/w_2000,h_1250,al_c,q_85/hero.jpg' -OutFile (Join-Path $dir 'hero.jpg'); Write-Host 'OK hero.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_b637e4a8e3654da6920c7931c43209ad~mv2.png/v1/fill/w_1400,h_1050,al_c,q_85/atelier.jpg' -OutFile (Join-Path $dir 'atelier.jpg'); Write-Host 'OK atelier.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_f9d0b5a54c5d4276962a1e30a58c1870~mv2.png/v1/fill/w_1000,h_1250,al_c,q_85/signaletique.jpg' -OutFile (Join-Path $dir 'signaletique.jpg'); Write-Host 'OK signaletique.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_cabf97ee63d1465db714f2e7a40c600e~mv2.png/v1/fill/w_1000,h_1250,al_c,q_85/decoration.jpg' -OutFile (Join-Path $dir 'decoration.jpg'); Write-Host 'OK decoration.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_09ce53e3275f45d99b45180182201f3f~mv2.png/v1/fill/w_1000,h_1250,al_c,q_85/prototypage.jpg' -OutFile (Join-Path $dir 'prototypage.jpg'); Write-Host 'OK prototypage.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_8b80fda2468c4c788fe39faf98ad6257~mv2.png/v1/fill/w_1000,h_1250,al_c,q_85/verres.jpg' -OutFile (Join-Path $dir 'verres.jpg'); Write-Host 'OK verres.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_31a076e8d5ff4b9385bdb49a4a5b49d9~mv2.png/v1/fill/w_1000,h_1250,al_c,q_85/maquette.jpg' -OutFile (Join-Path $dir 'maquette.jpg'); Write-Host 'OK maquette.jpg'
+Invoke-WebRequest -Uri 'https://static.wixstatic.com/media/08834c_18f7af9fa52044648fb08f9af5718c8e~mv2.png/v1/fill/w_1000,h_1250,al_c,q_85/bijoux.jpg' -OutFile (Join-Path $dir 'bijoux.jpg'); Write-Host 'OK bijoux.jpg'
