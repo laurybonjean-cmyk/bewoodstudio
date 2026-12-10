@@ -54,3 +54,8 @@ Pour changer l'adresse de réception, remplacez `contact.bewoodstore@gmail.com` 
 - **Couleurs / polices** : variables en haut de `assets/css/style.css`.
 - **Ajouter un projet** : dans `realisations.html`, dupliquez un bloc `<button class="project" …>` et adaptez les attributs `data-*`, l'image et les textes. `data-tags` contrôle les filtres.
 - **Avis clients** : un modèle commenté est prêt dans `index.html`, à utiliser uniquement avec de vrais témoignages.
+
+- /* Alignement des projets : toutes les images sur la même ligne */
+.project { align-self: start; display: flex; flex-direction: column; justify-content: flex-start; }
+.projects--offset > * { margin-top: 0 !important; }
+
