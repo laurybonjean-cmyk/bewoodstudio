@@ -602,3 +602,7 @@ main { padding-top: var(--header-h); }
 }
 .nav .btn { background: var(--lilac); color: var(--forest-deep); border-color: var(--lilac); }
 .nav .btn:hover { background: var(--lilac-deep); border-color: var(--lilac-deep); color: #fff; }
+
+/* Alignement des projets : toutes les images sur la même ligne */
+.project { align-self: start; display: flex; flex-direction: column; justify-content: flex-start; }
+.projects--offset > * { margin-top: 0 !important; }
