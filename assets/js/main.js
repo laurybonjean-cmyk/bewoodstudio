@@ -172,3 +172,14 @@
     });
   }
 })();
+
+/* Vidéo : bouton pause / lecture */
+(() => {
+  const btn = document.querySelector('[data-video-toggle]');
+  const video = document.querySelector('.video-band__media');
+  if (!btn || !video) return;
+  btn.addEventListener('click', () => {
+    if (video.paused) { video.play(); btn.classList.remove('is-paused'); btn.setAttribute('aria-label', 'Mettre la vidéo en pause'); }
+    else { video.pause(); btn.classList.add('is-paused'); btn.setAttribute('aria-label', 'Lire la vidéo'); }
+  });
+})();

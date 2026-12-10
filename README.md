@@ -20,24 +20,19 @@ assets/js/main.js       Menu mobile, animations, filtres, formulaire
 assets/img/             Logo, favicon, photos
 ```
 
-## 1. Récupérer les photos (une seule fois)
+## Photos
 
-Les photos viennent de l'ancien site Wix. Tant qu'elles ne sont pas dans `assets/img/`, le site les affiche depuis Wix automatiquement, mais elles disparaîtront si vous fermez le compte Wix. Pour les copier dans le dépôt :
+Toutes les photos sont dans `assets/img/` (sélection issue du dossier Drive « bewood studio »), optimisées pour le web.
+Pour en changer une : remplacez le fichier du même nom (paysage 16:10 pour `hero.jpg`, 4:3 pour `atelier.jpg`, portrait 4:5 pour les projets, ~1000 px de large, JPEG qualité 80).
 
-- **Mac / Linux** : `bash telecharger-images.sh`
-- **Windows** : clic droit sur `telecharger-images.ps1` → *Exécuter avec PowerShell*
-
-Puis ajoutez-les au dépôt (`git add assets/img` ou glisser-déposer sur GitHub).
-Pour changer une photo : remplacez le fichier du même nom dans `assets/img/` (format paysage pour `hero.jpg`, portrait 4:5 pour les projets).
-
-## 2. Publier sur GitHub Pages
+## 1. Publier sur GitHub Pages
 
 1. Créez un dépôt sur github.com (ex. `bewood-studio`), public.
 2. **Add file → Upload files** : glissez **le contenu** de ce dossier (pas le dossier lui-même), puis *Commit changes*.
 3. **Settings → Pages** → *Source : Deploy from a branch* → branche `main`, dossier `/ (root)` → *Save*.
 4. Après 1 à 2 minutes, le site est en ligne sur `https://VOTRE-PSEUDO.github.io/bewood-studio/`.
 
-## 3. Brancher le nom de domaine bewoodstudio.com
+## 2. Brancher le nom de domaine bewoodstudio.com
 
 1. Dans **Settings → Pages → Custom domain**, saisissez `www.bewoodstudio.com` puis *Save* (GitHub crée un fichier `CNAME`).
 2. Chez votre registraire de domaine (ou dans Wix → Domaines si le domaine a été acheté chez Wix), modifiez les DNS :
@@ -46,12 +41,12 @@ Pour changer une photo : remplacez le fichier du même nom dans `assets/img/` (f
 3. Une fois le domaine validé, cochez **Enforce HTTPS**.
 4. Déconnectez le domaine du site Wix pour éviter les conflits.
 
-## 4. Activer le formulaire de contact
+## 3. Activer le formulaire de contact
 
 Le formulaire utilise [FormSubmit](https://formsubmit.co) (gratuit, sans compte).
 À la **première** demande envoyée depuis le site en ligne, FormSubmit envoie un e-mail d'activation à l'adresse de réception : cliquez sur le lien pour activer. Les demandes suivantes arriveront directement dans la boîte mail.
 
-Pour changer l'adresse de réception, remplacez `contact@laseratelier.fr` dans `contact.html` (attributs `action`, `data-endpoint`, `data-email`).
+Pour changer l'adresse de réception, remplacez `contact.bewoodstore@gmail.com` dans `contact.html` (attributs `action`, `data-endpoint`, `data-email`).
 
 ## Modifier les contenus
 
